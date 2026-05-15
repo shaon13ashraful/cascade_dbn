@@ -1,0 +1,80 @@
+CSE 756 — Probabilistic Models
+Topic 12 — Influence in Social Media
+Cascade Prediction via Dynamic Bayesian Networks
+============================================================
+
+Users: 456,626  |  Bins: 673  |  Positive rate: 0.0014
+
+SIMULATOR STATS
+  Cascade sizes — mean=75.9, median=24, max=400
+  Augmented train set: 319688 samples (0.0% positive)
+
+TEST SET RESULTS
+----------------------------------------
+
+Model: DBN+Aug
+  auc_roc             : 0.5183
+  avg_precision       : 0.0193
+  f1                  : 0.0164
+  precision           : 0.0083
+  recall              : 0.9982
+  precision_at_k      : 0.0669
+  k                   : 568
+  tp                  : 567
+  fp                  : 67922
+  tn                  : 5
+  fn                  : 1
+
+Model: DBN
+  auc_roc             : 0.5183
+  avg_precision       : 0.0193
+  f1                  : 0.0164
+  precision           : 0.0083
+  recall              : 0.9982
+  precision_at_k      : 0.0669
+  k                   : 568
+  tp                  : 567
+  fp                  : 67922
+  tn                  : 5
+  fn                  : 1
+
+Model: NetInf
+  auc_roc             : 0.5
+  avg_precision       : 0.0083
+  f1                  : 0.0
+  precision           : 0.0
+  recall              : 0.0
+  precision_at_k      : 0.0827
+  k                   : 568
+  tp                  : 0
+  fp                  : 0
+  tn                  : 67927
+  fn                  : 568
+
+Model: Logistic
+  auc_roc             : 0.9977
+  avg_precision       : 0.7799
+  f1                  : 0.6452
+  precision           : 0.4971
+  recall              : 0.919
+  precision_at_k      : 0.7007
+  k                   : 568
+  tp                  : 522
+  fp                  : 528
+  tn                  : 67399
+  fn                  : 46
+
+Model: Log+Aug
+  auc_roc             : 0.9976
+  avg_precision       : 0.7721
+  f1                  : 0.6707
+  precision           : 0.539
+  recall              : 0.8873
+  precision_at_k      : 0.6954
+  k                   : 568
+  tp                  : 504
+  fp                  : 431
+  tn                  : 67496
+  fn                  : 64
+
+Total elapsed: 5126.5s
